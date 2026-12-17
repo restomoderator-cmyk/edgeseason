@@ -42,30 +42,43 @@
 
    Если какое-то поле сервису не нужно, поставить ему пустое имя "": оно не отправится. */
 window.ES_SIGNUP = {
+  /* RU: Unisender, форма «Сезон RU» (id 425333), список «Сезон. Первый состав RU». Подключено 17.12.2026.
+     Адрес и скрытые поля взяты из HTML-кода формы в кабинете Unisender. Это публичный адрес формы, не ключ.
+     Галочку согласия и поле-ловушку в Unisender не отправляем (их проверяет сама страница). */
   ru: {
-    action: "",
+    action: "https://cp.unisender.com/ru/subscribe?hash=6jobmidt63158fddb9w5xx4pu3bgd7baxgkohqsbdfpah6bmiki7y",
     target: "frame",
     fields: {
       email: "email",          /* почта */
-      consent: "consent",      /* галочка согласия */
-      honeypot: "website"      /* ловушка для ботов */
+      consent: "",             /* не отправляется */
+      honeypot: ""             /* не отправляется */
     },
     values: {
       consent: "yes"
     },
-    extra: {}
+    extra: {
+      charset: "UTF-8",
+      default_list_id: "1",
+      overwrite: "2",
+      is_v5: "1"
+    }
   },
+  /* EN: Brevo, форма подписки (код получен 17.12.2026). Публичный адрес формы, не ключ.
+     Поле-ловушка Brevo email_address_check уходит пустым. Галочку согласия в Brevo не отправляем. */
   en: {
-    action: "",
+    action: "https://232a59c5.sibforms.com/serve/MUIFAFgoD6FjuCK0unKTK-su6tq0oo2VSxozJGgXNQHkA1LN8SWl8tAaOO6d3d3UNHuVz7fBOlR8PQqwzcOXkvoIArivfrKfVLUeJDH0xRbxjnzoZsjTSAx0djA89Ng5p66MqaJWYXrF2J5RpQwxp5rst9flCYWUcr7DEk9qGv5LhLcYpJsOaTTaMVabKa9PYCL8i7J7c4MjsY3V4w==",
     target: "frame",
     fields: {
-      email: "email",
-      consent: "consent",
-      honeypot: "website"
+      email: "EMAIL",
+      consent: "",
+      honeypot: "email_address_check"
     },
     values: {
       consent: "yes"
     },
-    extra: {}
+    extra: {
+      locale: "en",
+      html_type: "simple"
+    }
   }
 };
