@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#181425">
 <meta name="robots" content="noindex, nofollow">
 <style>html{background:#181425}</style>
-<script>(function(){var l=null,d=document.documentElement,n=navigator,u=n.userAgent||'';try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('es_lang')}catch(e){}if(l!=='ru'&&l!=='en'){l=/^(ru|uk|be|kk)\b/i.test(n.language||'')?'ru':'en'}d.lang=l;d.setAttribute('data-l',l);
+<script>(function(){var l=null,d=document.documentElement,n=navigator,u=n.userAgent||'';try{l=new URLSearchParams(location.search).get('lang')}catch(e){}if(l!=='en'){l='ru'}d.lang=l;d.setAttribute('data-l',l);
 /* Устройство: от него зависит, какую подсказку про иконку показать. Никуда не отправляется. */
 d.setAttribute('data-os',/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&n.maxTouchPoints>1)?'ios':/Android/.test(u)?'android':'desk');
 if(/Instagram|FBAN|FBAV|musical_ly|BytedanceWebview|TikTok/i.test(u))d.setAttribute('data-inapp','1');
@@ -57,10 +57,6 @@ try{if(n.standalone||matchMedia('(display-mode: standalone)').matches)d.setAttri
       <span class="hud__t"><span lang="ru">СЕЗОН</span><span lang="en">SEASON</span></span>
     </a>
     <span class="hud__sp"></span>
-    <div class="lang" role="group" aria-label="Язык / Language">
-      <button type="button" data-set="ru" aria-pressed="true">RU</button>
-      <button type="button" data-set="en" aria-pressed="false">EN</button>
-    </div>
   </div>
 </header>
 
